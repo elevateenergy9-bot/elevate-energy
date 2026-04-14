@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Elevate Energy - Quality Elevators, Solar, and UPS Systems in Bangalore. Focus on premium products and service.">
+    <title>Elevate Energy - Powering Your Future</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="logo">
+            <a href="#hero"><img src="assets/logo.png" alt="Elevate Energy Logo"></a>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Products</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="fade-in">Powering Your World With <br/><span class="text-gradient">Precision & Sustainability</span></h1>
+            <p class="fade-in delay-1">Uncompromising Quality in Elevators, Solar Solutions, and UPS Systems.</p>
+            <a href="#services" class="btn primary-btn fade-in delay-2">Explore Solutions</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text slide-up">
+                    <h2 class="section-title">About <span class="highlight">Us</span></h2>
+                    <p class="lead-text">Based in the tech hub of Bangalore, Elevate Energy is dedicated to providing state-of-the-art power and vertical mobility solutions.</p>
+                    <p>Our main focus is delivering <strong>unmatched quality products and exceptional service</strong>. Whether it's ensuring your business never experiences downtime, providing smooth and luxurious transit within your buildings, or harnessing the power of the sun for a greener tomorrow, we are your trusted partners.</p>
+                    <ul class="features-list">
+                        <li><i class="icon-check"></i> Quality Guaranteed</li>
+                        <li><i class="icon-check"></i> 24/7 Expert Support</li>
+                        <li><i class="icon-check"></i> Sustainable Innovation</li>
+                    </ul>
+                </div>
+                <div class="about-visuals slide-up delay-1">
+                    <div class="glass-card stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-text">Commitment to Service</div>
+                    </div>
+                    <div class="glass-card stat-card mt-2">
+                        <div class="stat-number">Premium</div>
+                        <div class="stat-text">Quality Products</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Products Section -->
+    <section class="services section-padding" id="services">
+        <div class="container">
+            <div class="section-header center">
+                <h2 class="section-title">Our Core <span class="highlight">Products</span></h2>
+                <p>Engineered for excellence. Designed for the future.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1: Solar -->
+                <div class="service-card zoom-in">
+                    <div class="service-img-wrap">
+                        <img src="assets/solar.png" alt="Advanced Solar Panels" loading="lazy">
+                        <div class="overlay"></div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Solar Solutions</h3>
+                        <p>Harness clean, renewable energy with our high-efficiency solar panel installations designed to seamlessly reduce your carbon footprint.</p>
+                        <a href="javascript:void(0);" onclick="openModal('solar-modal')" class="link-btn">Learn More &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Service 2: UPS -->
+                <div class="service-card zoom-in delay-1">
+                    <div class="service-img-wrap">
+                        <img src="assets/ups.png" alt="Industrial UPS System" loading="lazy">
+                        <div class="overlay"></div>
+                    </div>
+                    <div class="service-content">
+                        <h3>UPS Systems</h3>
+                        <p>Robust Uninterrupted Power Supply solutions ensuring that your critical operations are never disrupted by power failures.</p>
+                        <a href="javascript:void(0);" onclick="openModal('ups-modal')" class="link-btn">Learn More &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Service 3: Elevators -->
+                <div class="service-card zoom-in delay-2">
+                    <div class="service-img-wrap">
+                        <img src="assets/elevator.png" alt="Luxurious Modern Elevator" loading="lazy">
+                        <div class="overlay"></div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Elevators</h3>
+                        <p>Sleek, high-performance vertical transit solutions ensuring smooth and safe rides for commercial and residential spaces.</p>
+                        <a href="javascript:void(0);" onclick="openModal('elevator-modal')" class="link-btn">Learn More &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Banner -->
+    <section class="cta-banner">
+        <div class="container center">
+            <h2>Experience The <span class="text-gradient">Elevate Energy</span> Standard</h2>
+            <p>Our commitment to quality means we don't just sell products; we engineer long-term solutions for your infrastructure.</p>
+            <a href="#contact" class="btn secondary-btn">Get a Consultation</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info slide-up">
+                    <h2 class="section-title">Get in <span class="highlight">Touch</span></h2>
+                    <p>Ready to upgrade your infrastructure with premium quality solutions? Reach out to us today.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="icon">📍</span>
+                            <div>
+                                <h4>Head Office</h4>
+                                <p>BSK 5th stage Uttarahalli Main Road, Bangalore 560061</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">✉️</span>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>elevateenergy9@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📞</span>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+91 9916622171</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form slide-up delay-1">
+                    <form id="contactForm" class="glass-form" action="https://formsubmit.co/elevateenergy9@gmail.com" method="POST">
+                        <h3>Send a Message</h3>
+                        <!-- Hidden inputs for formsubmit config -->
+                        <input type="hidden" name="_subject" value="New Contact Request from Elevate Energy Website">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
+                        
+                        <div class="form-group">
+                            <input type="text" name="Name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="Email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <select name="Service_Interest" required>
+                                <option value="" disabled selected>Interested In?</option>
+                                <option value="Elevators">Elevators</option>
+                                <option value="Solar">Solar</option>
+                                <option value="UPS Systems">UPS Systems</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="Message" placeholder="Your Message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn primary-btn submit-btn" id="submitBtn">Submit Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals -->
+    <!-- Elevator Modal -->
+    <div id="elevator-modal" class="modal">
+        <div class="modal-content glass-card">
+            <span class="close-btn" onclick="closeModal('elevator-modal')">&times;</span>
+            <h2 class="section-title">Elevator <span class="highlight">Accessories</span></h2>
+            <p>We deal with all elevator accessories, especially electrical components designed to ensure your elevators operate safely and efficiently.</p>
+            <ul class="modal-list">
+                <li><strong>VFD Drive:</strong> Variable Frequency Drives for energy-efficient elevator motor control.</li>
+                <li><strong>Door Drive:</strong> Reliable elevator door operations ensuring smooth opening and closing.</li>
+                <li><strong>Controller:</strong> Advanced control panels for intelligent elevator management.</li>
+                <li><strong>ARD:</strong> Automatic Rescue Devices to prevent trapping during power failure.</li>
+                <li><strong>Lift UPS:</strong> Dedicated backup power ensuring zero downtime transit.</li>
+                <li><strong>LOPs & COPs:</strong> Landing Operating Panels & Car Operating Panels with premium finishes.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Solar Modal -->
+    <div id="solar-modal" class="modal">
+        <div class="modal-content glass-card scrollable-modal">
+            <span class="close-btn" onclick="closeModal('solar-modal')">&times;</span>
+            <div class="modal-header">
+                <h2 class="section-title">Roof-Top Solar <span class="highlight">PV Solutions</span></h2>
+                <p class="lead-text mb-0">On-Grid 3 KW - 10 KW & 10 KW - 100 KW</p>
+            </div>
+            
+            <div class="modal-divisions">
+                <div class="division">
+                    <h4 class="division-title highlight">Why Roof-Top Solar?</h4>
+                    <ul class="modal-list">
+                        <li>Electricity expenditures will be <strong>virtually non-existent</strong>.</li>
+                        <li>An investment for a better future with an <strong>ROI of approximately 21.8%</strong>. Recover investment within 4-5 years.</li>
+                        <li>A private energy generation plant matching lifespan of <strong>over 25 years</strong>.</li>
+                        <li>Enjoy lucrative <strong>Tax benefits</strong> and avoid standard tariff hikes.</li>
+                        <li>Contribute directly to a <strong>reduced carbon footprint</strong>.</li>
+                    </ul>
+                </div>
+                
+                <div class="division">
+                    <h4 class="division-title highlight">Why Choose Us?</h4>
+                    <ul class="modal-list">
+                        <li><strong>ISO 9001:2015</strong> Certified (International Organization for Standardization).</li>
+                        <li>Effective <strong>government interface</strong> solutions.</li>
+                        <li>Experienced team with <strong>over 30 years</strong> of industry competence.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="modal-divisions mt-3">
+                <div class="division">
+                    <h4 class="division-title highlight">What We Offer</h4>
+                    <ul class="modal-list">
+                        <li>Comprehensive <strong>Site assessment and feasibility</strong> analysis.</li>
+                        <li>Properly <strong>Optimized solutions</strong> tailored to your specific requirements.</li>
+                        <li><strong>PM Suryodaya Yojana</strong> subsidies (Applicable for 3 KW - 10 KW).</li>
+                        <li>Complete <strong>ESCOM approvals</strong> including PPA (Power Purchase Agreement).</li>
+                        <li>End-to-End Delivery, Installation, and <strong>Project Commissioning</strong>.</li>
+                    </ul>
+                </div>
+
+                <div class="division">
+                    <h4 class="division-title highlight">How Does It Work?</h4>
+                    <ol class="modal-list numbered-list">
+                        <li><strong>DC electricity</strong> is generated when sun hits the high-efficiency panels.</li>
+                        <li>The <strong>Solar Inverter</strong> converts DC to AC for operating electrical appliances.</li>
+                        <li>Electricity consumption is measured efficiently via a <strong>Net Meter</strong>.</li>
+                        <li>Any <strong>excess power generated</strong> can effortlessly be sent back to the grid.</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="modal-divisions mt-3">
+                <div class="division">
+                    <h4 class="division-title highlight">Structure Types</h4>
+                    <ul class="modal-list">
+                        <li><strong>Sheet Roof:</strong> Ideal for properties without an open terrace.</li>
+                        <li><strong>Mid Raise (3ft):</strong> The most widely prevalent and accessible structure type.</li>
+                        <li><strong>High Raise (>8ft):</strong> Optimal space utilization, creates shaded terrace areas, and protects panels.</li>
+                    </ul>
+                </div>
+                
+                <div class="division">
+                    <h4 class="division-title highlight">Power Range & Standards</h4>
+                    <ul class="modal-list">
+                        <li>All panels <strong>BIS-checked</strong> for strict quality and potential hazards.</li>
+                        <li><strong>3 KW - 10 KW:</strong> Perfect for a single villa or small residence. Eligible for PM Suryodaya Yojana.</li>
+                        <li><strong>10 KW - 100 KW:</strong> Custom-tailored for high-rise apartments, complexes, and hospitals.</li>
+                        <li><strong>Core Values:</strong> Professional Service, Reliable Energy, Cost Effective Power.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="modal-divisions mt-3" style="border-top: 1px solid rgba(255,255,255,0.05); padding-top: 2rem;">
+                <div class="division">
+                    <h4 class="division-title highlight" style="font-size: 1.1rem; margin-bottom: 0.5rem; border: none; padding-bottom: 0;">On-Grid Solution</h4>
+                    <p>Connects directly to the main utility grid. Allows you to sell excess power back to the grid and drastically reduce electricity bills.</p>
+                </div>
+                <div class="division">
+                    <h4 class="division-title highlight" style="font-size: 1.1rem; margin-bottom: 0.5rem; border: none; padding-bottom: 0;">Off-Grid Solution</h4>
+                    <p>Independent from the power grid. Includes battery storage to store energy during the day for use at night or during power outages.</p>
+                </div>
+                <div class="division">
+                    <h4 class="division-title highlight" style="font-size: 1.1rem; margin-bottom: 0.5rem; border: none; padding-bottom: 0;">Hybrid Solution</h4>
+                    <p>Connected to the grid but also includes battery backup, ensuring you have power even if the grid fails while still maximizing savings.</p>
+                </div>
+            </div>
+            
+            <div class="portfolio-box mt-3">
+                <h4 class="highlight center">Our Trusted Portfolio</h4>
+                <p class="center">Extensive completion of on-grid rooftop solar installations around Bangalore.<br>These projects exemplify our commitment to delivering high-quality, sustainable energy solutions tailored perfectly to the unique needs of our clients.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- UPS Modal -->
+    <div id="ups-modal" class="modal">
+        <div class="modal-content glass-card">
+            <span class="close-btn" onclick="closeModal('ups-modal')">&times;</span>
+            <h2 class="section-title">UPS <span class="highlight">Systems</span></h2>
+            <div class="modal-divisions">
+                <div class="division">
+                    <h4 class="highlight">Online UPS</h4>
+                    <p>Provides continuous, uninterrupted protection by converting AC to DC and back to AC power, delivering zero-transfer-time backup crucial for sensitive electronics.</p>
+                </div>
+                <div class="division">
+                    <h4 class="highlight">Offline UPS</h4>
+                    <p>Cost-effective backup power that switches to battery during a blackout. Ideal for basic office setups and home appliances.</p>
+                </div>
+                <div class="division">
+                    <h4 class="highlight">Stabilizers</h4>
+                    <p>We also provide high-quality voltage stabilizers to protect your valuable equipment from power fluctuations and voltage spikes.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-bottom">
+            <img src="assets/logo.png" alt="Elevate Energy" style="height: 120px; background-color: rgba(255,255,255,0.95); padding: 12px 25px; border-radius: 12px; margin: 0 auto 1.5rem; display: block;">
+            <p>&copy; 2026 Elevate Energy. All Rights Reserved. Designed with precision in Bangalore.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
